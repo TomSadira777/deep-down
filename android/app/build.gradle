@@ -1,0 +1,38 @@
+plugins { id "com.android.application" }
+
+// The app is the same page as the website. This copies it in at build time and adds the few lines
+// that let it use the phone's own share sheet and color the bars at the top and bottom.
+abstract class CopyApp extends DefaultTask {
+    @InputFile abstract RegularFileProperty getPage()
+    @InputFile abstract RegularFileProperty getBridge()
+    @OutputDirectory abstract DirectoryProperty getOut()
+    @TaskAction void run() {
+        def html = page.get().asFile.getText("UTF-8")
+        def i = html.indexOf("<script>")
+        if (i < 0) throw new GradleException("No script found in the app page")
+        html = html.substring(0, i) + "<script>" + bridge.get().asFile.getText("UTF-8") + "</script>\n" + html.substring(i)
+        html = html.replaceAll(/<link rel="(manifest|canonical|icon|apple-touch-icon)"[^>]*>/, "")
+        new File(out.get().asFile, "index.html").setText(html, "UTF-8")
+    }
+}
+
+android {
+    namespace "com.tomsadira.deepdown"
+    compileSdk 36
+    defaultConfig {
+        applicationId "com.tomsadira.deepdown"
+        minSdk 26
+        targetSdk 36
+        versionCode 1
+        versionName "1.0"
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+
+def copyApp = tasks.register("copyApp", CopyApp) {
+    page = file("../../docs/app/index.html")
+    bridge = file("bridge.js")
+}
+androidComponents.onVariants(androidComponents.selector().all()) { v ->
+    v.sources.assets.addGeneratedSourceDirectory(copyApp) { it.out }
+}
