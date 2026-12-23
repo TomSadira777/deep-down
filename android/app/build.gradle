@@ -30,7 +30,7 @@ android {
 }
 
 def copyApp = tasks.register("copyApp", CopyApp) {
-    page = file("../../docs/app/index.html")
+    page = file("../../app/index.html")
     bridge = file("bridge.js")
 }
 androidComponents.onVariants(androidComponents.selector().all()) { v ->
