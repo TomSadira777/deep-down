@@ -40,3 +40,19 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: screenshots, path: shots }
+  save:
+    # Keeps the latest unsigned build and its screenshots on the "builds" branch.
+    needs: [build, try-it]
+    if: ${{ !cancelled() && needs.build.result == 'success' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/out }
+      - run: |
+          rm -rf /tmp/out/debug-apk
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan builds && git rm -rfq . && cp -r /tmp/out/. . && git add -A
+          git commit -qm "Build of ${GITHUB_SHA::7}" && git push -f origin builds
