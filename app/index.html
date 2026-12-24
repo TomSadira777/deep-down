@@ -459,18 +459,23 @@ const TOP = [
    "The teaching goes: search the whole world and you'll find no one dearer to you than yourself. It's the same for everyone else. So, don't harm them.","dear",BUD),
   F("disillusioned","Disillusioned","I believed in them","Someone or something you looked up to turned out to be different.","You believed in something good. That part was real.","Keep the value, not the idol.",
    "Separate the two. What you admired, like honesty, courage or care, is still worth having. It just doesn't live where you thought.|Look for it somewhere closer. Look for it in you.",
-   "It hurts most when it's someone we trusted. Researchers describe betrayal as harm done by a person we counted on. It's fair to be shaken.","betray")]),
+   "It hurts most when it's someone we trusted. Researchers describe betrayal as harm done by a person we counted on. It's fair to be shaken.","betray"),
+  F("violated","Violated","Something was done to me","Someone crossed a line with your body, your home or your private life.","Your body and your life belong to you.","Get to safety and to someone kind.",
+   "What they did is not your fault. It isn't your fault if you froze, or if you didn't say anything until now.|You choose who to tell, and when. Trained people will listen without pushing you.",
+   "Feeling dirty or wrong afterward is common. The feeling belongs to what was done, not to you. In the US, RAINN's hotline is 800-656-4673, any time.","rainn betray",HEAVY)]),
  B("inward","Turned inward","It's about me","#3E5F3B","inward","Sometimes we feel this toward ourselves. It's one of the hardest ones to hold, so go gently.","kind",[
   F("selfcritical","Self-critical","I can't believe I did that","There's a harsh voice in your head, and it's aimed at you.","Wanting to be good.","Change the voice.",
    "Say the same thing the way you'd say it to someone you love. Keep the truth and lose the cruelty.|\"I messed that up, and I can make it right\" is stronger than \"I'm an idiot.\"",
    "Search the whole world, the teaching says, and you'll find no one dearer to you than yourself. You're allowed to be someone you care for.","dear kind",BUD),
-  F("violated","Violated","Something was done to me","Someone crossed a line with your body, your home or your private life.","Your body and your life belong to you.","Get to safety and to someone kind.",
-   "What they did is not your fault. It isn't your fault if you froze, or if you didn't say anything until now.|You choose who to tell, and when. Trained people will listen without pushing you.",
-   "Feeling dirty or wrong afterward is common. The feeling belongs to what was done, not to you. In the US, RAINN's hotline is 800-656-4673, any time.","rainn betray",HEAVY),
   F("selfloathing","Self-loathing","I can't stand myself","It feels like the problem is all of you.","Pain that turned around and pointed at you.","Bring someone in.",
    "This is too heavy to think your way out of alone. Tell someone you trust: \"I've been really hard on myself, and it's bad.\"|Until then, do one kind thing for your body. Water, a blanket, sleep.",
    "This is close to shame, which judges your whole self instead of one thing you did. It feels like the truth. It's a feeling, and people do come out the other side of it.","guilt",{heavy:1,now:1})],HEAVY)]}
 ];
+
+// Some feelings are reached more than one way. Each extra place opens the same page.
+const ALSO={"disgusted-wrong-violated":["scared-exposed","mad-wronged"],"disgusted-inward-selfloathing":["sad-onme"]};
+{ const at=k=>k.split("-").slice(1).reduce((n,id)=>n.kids.find(x=>x.id===id),TOP.find(e=>e.id===k.split("-")[0]));
+  for(const k in ALSO) ALSO[k].forEach(b=>at(b).kids.push({...at(k)})); }
 
 const N = {};
 TOP.forEach(e=>{
@@ -542,7 +547,8 @@ function startBreath(){
 // UI: the English phrase, then the Spanish.
 const UI_ES={
 "How do you feel?":"¿Cómo te sientes?","I'm not sure":"No lo sé","What is this?":"¿Qué es esto?","Share it":"Compartir","Browse all feelings":"Ver todas las emociones",
-"Back":"Atrás","More":"Más","Forward":"Adelante","Layers you came through":"Capas por las que pasaste","Which one is closest?":"¿Cuál se acerca más?","That's okay.":"Está bien no saber.",
+"Back":"Atrás","Add it to your phone":"Agrégala a tu teléfono","No app store needed":"Sin tienda de apps","No app store needed. It gets its own icon, and it works without a connection.":"No necesitas una tienda de apps. Tiene su propio ícono y funciona sin conexión.","Add it now":"Agregar ahora","On iPhone":"En iPhone","On Android":"En Android",
+"Open this page in Safari.|Tap Share, the square with an arrow pointing up.|Tap Add to Home Screen.":"Abre esta página en Safari.|Toca Compartir, el cuadrado con una flecha hacia arriba.|Toca Agregar a inicio.","Open this page in Chrome.|Tap the three dots at the top.|Tap Add to Home screen.":"Abre esta página en Chrome.|Toca los tres puntos de arriba.|Toca Agregar a pantalla principal.","More":"Más","Forward":"Adelante","Layers you came through":"Capas por las que pasaste","Which one is closest?":"¿Cuál se acerca más?","That's okay.":"Está bien no saber.",
 "At the root":"En la raíz","What to do with it":"Qué hacer con esto","Good to know":"Bueno saberlo","A Buddhist teaching":"Una enseñanza budista","Close by":"Emociones cercanas",
 "Talk to someone":"Habla con alguien","Thinking about ending your life?":"¿Estás pensando en quitarte la vida?","Talk to someone now":"Habla con alguien ahora",
 "You don't have to be in crisis. These are free, day or night.":"No hace falta estar en crisis. Son gratis, de día y de noche.",
@@ -668,11 +674,12 @@ const N_ES={
 "disgusted-wrong-disillusioned":["Desengaño","Yo creía en esa persona","Alguien o algo que admirabas resultó ser diferente.","Creíste en algo bueno. Esa parte fue real.","Quédate con el valor, no con el ídolo.","Separa las dos cosas. Lo que admirabas, como la honestidad, la valentía o el cuidado, sigue valiendo la pena. Solo que no vive donde creías.|Búscalo más cerca. Búscalo en ti.","Duele más cuando es alguien en quien confiábamos. Los investigadores describen la traición como un daño que hace una persona con la que contábamos. Es normal que te sacuda.","Creí en alguien, y no era quien yo pensaba."],
 "disgusted-inward":["Hacia mí","Se trata de mí","A veces sentimos esto hacia nosotros mismos. Es de lo más difícil de sostener, así que ve con suavidad."],
 "disgusted-inward-selfcritical":["Autocrítica","No puedo creer que hice eso","Hay una voz dura en tu cabeza, y te apunta a ti.","Querer ser una buena persona.","Cambia la voz.","Di lo mismo como se lo dirías a alguien que amas. Quédate con la verdad y quita la crueldad.|\"Me equivoqué, y puedo repararlo\" es más fuerte que \"soy un desastre\".","Busca por el mundo entero, dice la enseñanza, y no encontrarás a nadie más querido para ti que tú. Tienes permiso de ser alguien a quien cuidas.","Quiero hacer las cosas bien, y siento que no pude.","Me estoy tratando con mucha dureza."],
-"disgusted-inward-violated":["Invasión","Alguien me hizo algo","Alguien cruzó una línea con tu cuerpo, tu hogar o tu vida privada.","Tu cuerpo y tu vida te pertenecen.","Busca un lugar seguro y a alguien amable.","Lo que hizo no es tu culpa. No es tu culpa si te paralizaste, ni si no dijiste nada hasta ahora.|Tú eliges a quién contarle, y cuándo. Hay personas preparadas que te escucharán sin presionarte.","Es común sentir suciedad o que hay algo malo en ti después. Ese sentimiento le pertenece a lo que hicieron, no a ti. En EE. UU., la línea de RAINN es 800-656-4673, a cualquier hora, y atiende en español.","Alguien cruzó una línea conmigo. No fue mi culpa.","Alguien me hizo daño."],
+"disgusted-wrong-violated":["Invasión","Alguien me hizo algo","Alguien cruzó una línea con tu cuerpo, tu hogar o tu vida privada.","Tu cuerpo y tu vida te pertenecen.","Busca un lugar seguro y a alguien amable.","Lo que hizo no es tu culpa. No es tu culpa si te paralizaste, ni si no dijiste nada hasta ahora.|Tú eliges a quién contarle, y cuándo. Hay personas preparadas que te escucharán sin presionarte.","Es común sentir suciedad o que hay algo malo en ti después. Ese sentimiento le pertenece a lo que hicieron, no a ti. En EE. UU., la línea de RAINN es 800-656-4673, a cualquier hora, y atiende en español.","Alguien cruzó una línea conmigo. No fue mi culpa.","Alguien me hizo daño."],
 "disgusted-inward-selfloathing":["Odio hacia mí","No me soporto","Se siente como si el problema fueras tú, por completo.","Un dolor que se dio la vuelta y te apuntó a ti.","Deja entrar a alguien.","Esto pesa demasiado para salir a solas, solo pensando. Dile a alguien de confianza: \"Me he tratado con mucha dureza, y está grave\".|Mientras tanto, haz algo amable por tu cuerpo. Agua, una cobija, dormir.","Esto se parece a la vergüenza, que juzga a toda tu persona en lugar de una cosa que hiciste. Se siente como la verdad. Es una emoción, y las personas sí salen al otro lado.","Siento que el problema soy yo, por completo.","Ahora mismo no me soporto."]
 };
 
 // ---------- The mark: the five color bands, with a compass needle that points down. ----------
+for(const k in ALSO) ALSO[k].forEach(b=>N_ES[b+"-"+k.split("-")[2]]=N_ES[k]);
 const NEEDLE=`<g class="needle"><path d="M50 14L62 50H38Z" fill="#fff"/><path d="M50 86L62 50H38Z" fill="#fff" opacity=".5"/></g>`;
 const LOGO=()=>`<svg class="logo" viewBox="0 0 100 100" aria-hidden="true">${TOP.map((t,i)=>`<rect y="${i*20}" width="100" height="20.4" fill="${t.c}"/>`).join("")}${NEEDLE}</svg>`;
 
@@ -727,10 +734,13 @@ function view(id){
   if(id==="home") return ["#fff","#2B1512",`<div class="say pad" style="padding-block:22px 18px"><h1 tabindex="-1" style="font-size:clamp(34px,9.4vw,58px)">${t("How do you feel?")}</h1></div><div class="tiles main">${TOP.map(e=>tile(e.id,e.name,"",e.c,e.f,e.id)).join("")}</div><div class="row">${tile("unsure",t("I'm not sure"),"","#fff","#2B1512").replace('class="t"','class="t strip"')}<button class="lang" data-lang="${lang==="es"?"en":"es"}" lang="${lang==="es"?"en":"es"}">${lang==="es"?"English":"Español"}</button></div><div class="pair"><button data-go="about">${t("What is this?")}</button><button data-go="share">${t("Share it")}</button></div>`];
   if(id==="about") return ["#fff","#2B1512",layers(id)+`<div class="say pad"><div class="brand">${LOGO()}<div><h1 tabindex="-1">Deep Down</h1><p>${t("An emotional compass")}</p></div></div><p>${t("Deep down, how do you feel? Maybe you're just generally upset, or mad, or feeling good. That's enough to start.")}</p><p>${t("Tap the word that's closest to how you feel, then keep tapping down until you find one that fits.")}</p><p>${t("Continue to explore the feeling as deeply as you need to, look underneath and around it, and find good ways to work with it in the moment.")}</p></div>
     <div class="sheet">${ABOUT.map(([c,f,h,p],i)=>{ if(lang==="es") [h,p]=ABOUT_ES[i]; return `<section class="panel pad" style="--b:${c};color:${f};padding-block:36px"><h2>${h}</h2>${ps(p)}</section>${i===4?talk():""}`; }).join("")}</div>
-    ${tile("share",t("Share it"),t("It's free. Pass it on."),"#fff","#2B1512")}`+bar()];
+    ${canAdd()?tile("install",t("Add it to your phone"),t("No app store needed"),"#1d0d0a","#fff"):""}${tile("share",t("Share it"),t("It's free. Pass it on."),"#fff","#2B1512")}`+bar()];
   if(id==="share") return ["#fff","#2B1512",layers(id)+`<div class="say pad"><h1 tabindex="-1">${t("Know someone who could use this?")}</h1><p>${t("It's free. Who is it for?")}</p></div>
     <div class="tiles">${shareList().map(([n,l],i)=>`<button class="t" data-share="${i}" style="--b:${[TOP[1],TOP[2],TOP[4]][i].c}"><b>${n}${chev}</b><span>${l}</span></button>`).join("")}</div>
     <div class="say pad said" id="said" role="status"><p>${t("Tap one and I'll copy a short message with the link, ready to paste.")}</p></div>`+bar()];
+  if(id==="install") return ["#fff","#2B1512",layers(id)+`<div class="say pad"><h1 tabindex="-1">${t("Add it to your phone")}</h1><p>${t("No app store needed. It gets its own icon, and it works without a connection.")}</p></div>
+    ${installer?`<button class="t" data-install style="--b:#1d0d0a;--f:#fff"><b>${t("Add it now")}${chev}</b></button>`:""}
+    <div class="sheet">${[[TOP[1].c,"On iPhone","Open this page in Safari.|Tap Share, the square with an arrow pointing up.|Tap Add to Home Screen."],[TOP[4].c,"On Android","Open this page in Chrome.|Tap the three dots at the top.|Tap Add to Home screen."]].map(([c,h,p])=>`<section class="panel pad" style="--b:${c};color:#fff;padding-block:36px"><h2>${t(h)}</h2>${ps(t(p))}</section>`).join("")}</div>`+bar()];
   if(id==="unsure") return ["#fff","#2B1512",layers(id)+`<div class="say pad"><h1 tabindex="-1">${t("That's okay.")}</h1><p>${t("Which one is closest?")}</p></div><div class="tiles">${TOP.map(e=>tile(e.id,e.hint,"",e.c,e.f)).join("").replace(/<b>/g,'<b style="font-size:clamp(25px,6.6vw,34px)">')}</div>${talk()}`];
   if(id==="help") return ["#1B3850","#fff",layers(id)+`<div class="say pad"><h1 tabindex="-1">${t("Talk to someone")}</h1><p>${t("You don't have to be in crisis. These are free, day or night.")}</p></div>
     <div class="tiles">
@@ -757,7 +767,12 @@ function view(id){
     <section class="panel pad" style="--b:${d};padding-block:30px 14px"><h2 class="near">${t("Close by")}</h2></section>
     <div class="tiles">${sib.map(k=>tile(k.key,k.name,k.line,k.c,k.f)).join("")}</div>`+bar()];}
 }
-const ok=id=>id==="breathe"||!!showKey(id)||["about","share"].includes(id)||id==="home"||id==="unsure"||id==="help"||!!N[id];
+// Adding the web app to a phone or computer. Hidden once it's installed, and inside the Android app.
+let installer=null;
+const canAdd=()=>/^http/.test(location.protocol)&&!matchMedia("(display-mode:standalone)").matches&&!navigator.standalone;
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();installer=e;if(location.hash==="#install")show();});
+addEventListener("appinstalled",()=>{installer=null;if(location.hash==="#install")go("home");});
+const ok=id=>id==="install"||id==="breathe"||!!showKey(id)||["about","share"].includes(id)||id==="home"||id==="unsure"||id==="help"||!!N[id];
 function show(){
   let id=location.hash.slice(1)||"home"; if(!ok(id)) id="home";
   if(id!==trail[at]){ if(at>0&&trail[at-1]===id) at--; else if(trail[at+1]===id) at++; else {trail=trail.slice(0,at+1).concat(id);at=trail.length-1;} }
@@ -783,6 +798,7 @@ const more=()=>{ const end=app.querySelector(".bar").getBoundingClientRect().top
 addEventListener("scroll",hint,{passive:true}); addEventListener("resize",hint); document.fonts?.ready.then(hint);
 app.addEventListener("click",e=>{
   if(e.target.closest("[data-more]")) return more();
+  if(e.target.closest("[data-install]")){ const i=installer; installer=null; if(i) i.prompt(); show(); return; }
   const s=e.target.closest("[data-step]"); if(s) return step(+s.dataset.step);
   const l=e.target.closest("[data-lang]"); if(l){ speak(l.dataset.lang); return show(); }
   const p=e.target.closest("[data-share]"); if(p) return pass(+p.dataset.share);
