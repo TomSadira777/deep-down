@@ -2,7 +2,7 @@
  "id": "/deep-down/app/",
  "name": "Deep Down",
  "short_name": "Deep Down",
- "description": "A free, private emotional compass. Tap the word closest to how you feel, and keep going until one fits. No account, no ads, no tracking.",
+ "description": "Find the word for what you feel. Free and private. No account, no typing, no tracking, no AI.",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
