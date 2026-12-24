@@ -7,7 +7,7 @@ Free, no ads, no account, no tracking. Nothing anyone taps is recorded. In Engli
 - Website: https://tomsadira777.github.io/deep-down/
 - App: https://tomsadira777.github.io/deep-down/app/
 
-Deep Down can't diagnose anyone or replace care. This is an early version, and mental health professionals haven't reviewed it yet.
+Deep Down can't diagnose anyone or replace care. This is an early version.
 
 ## What's here
 
