@@ -1,0 +1,498 @@
+12-25 06:18:06.863   551  1217 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.tomsadira.deepdown/.MainActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-25 06:18:06.870   901  1025 D nativeloader: Configuring clns-8 for other apk . target_sdk_version=36, uses_libraries=, library_path=/data/app/~~C_q-UNPSUagPR_dHM10XrQ==/com.tomsadira.deepdown-ApnT-pYl0P3A5RC2TdMf_g==/lib/x86_64, permitted_path=/data:/mnt/expand
+12-25 06:18:06.910   551  2001 D CoreBackPreview: Window{cc5db6d u0 Splash Screen com.tomsadira.deepdown}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@503d0aa, mPriority=0, mIsAnimationCallback=false}
+12-25 06:18:06.974  2013  2013 I sadira.deepdown: Late-enabling -Xcheck:jni
+12-25 06:18:06.998  2013  2013 I sadira.deepdown: Using CollectorTypeCMC GC.
+12-25 06:18:06.998  2013  2013 W sadira.deepdown: Unexpected CPU variant for x86: x86_64.
+12-25 06:18:06.998  2013  2013 W sadira.deepdown: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-25 06:18:07.005   551   589 I ActivityManager: Start proc 2013:com.tomsadira.deepdown/u0a209 for next-top-activity {com.tomsadira.deepdown/com.tomsadira.deepdown.MainActivity}
+12-25 06:18:07.213  2013  2013 W ziparchive: Unable to open '/data/app/~~C_q-UNPSUagPR_dHM10XrQ==/com.tomsadira.deepdown-ApnT-pYl0P3A5RC2TdMf_g==/base.dm': No such file or directory
+12-25 06:18:07.213  2013  2013 W ziparchive: Unable to open '/data/app/~~C_q-UNPSUagPR_dHM10XrQ==/com.tomsadira.deepdown-ApnT-pYl0P3A5RC2TdMf_g==/base.dm': No such file or directory
+12-25 06:18:07.243  2013  2013 D nativeloader: Configuring clns-7 for other apk /data/app/~~C_q-UNPSUagPR_dHM10XrQ==/com.tomsadira.deepdown-ApnT-pYl0P3A5RC2TdMf_g==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~C_q-UNPSUagPR_dHM10XrQ==/com.tomsadira.deepdown-ApnT-pYl0P3A5RC2TdMf_g==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.tomsadira.deepdown
+12-25 06:18:07.363   551   579 I AppsFilter: interaction: PackageSetting{39e7fb1 com.android.microdroid.empty_payload/10206} -> PackageSetting{94a7c96 com.tomsadira.deepdown/10209} BLOCKED
+12-25 06:18:07.846   551   578 E AppHibernationService: Package com.tomsadira.deepdown is not installed for user 0
+12-25 06:18:07.848   551   578 E AppHibernationService: Package com.tomsadira.deepdown is not installed for any user
+12-25 06:18:07.848   551   578 E AppHibernationService: Package com.tomsadira.deepdown is not installed for user 0
+12-25 06:18:07.848   551   578 E AppHibernationService: Package com.tomsadira.deepdown is not installed for any user
+12-25 06:18:07.999   551   576 V WindowManager:         {WCT{RemoteToken{bb5f047 Task{ec8128d #8 type=standard A=10209:com.tomsadira.deepdown}}} m=OPEN f=MOVE_TO_TOP leash=Surface(name=Task=8)/@0x5476c04 sb=Rect(0, 0 - 1080, 2280) eb=Rect(0, 0 - 1080, 2280) d=0 taskParent=-1},
+12-25 06:18:08.322  1202  1202 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=8, baseIntent=Intent { flg=0x10000000 cmp=com.tomsadira.deepdown/.MainActivity }
+12-25 06:18:08.350  1202  1243 D SessionCommitReceiver: Removing PromiseIcon for package: com.tomsadira.deepdown, install reason: 0, alreadyAddedPromiseIcon: false
+12-25 06:18:08.460  1342  2072 W chromium: [1225/061808.460487:WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+12-25 06:18:08.525  2013  2013 W sadira.deepdown: Entry not found
+12-25 06:18:08.531   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{c8b7fc4 com.android.cts.priv.ctsshim/10203} BLOCKED
+12-25 06:18:08.532   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{deb4ead com.google.android.youtube/10167} BLOCKED
+12-25 06:18:08.532   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{5f765e2 com.android.internal.display.cutout.emulation.corner/10002} BLOCKED
+12-25 06:18:08.532   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{a2d6d73 com.android.internal.display.cutout.emulation.double/10082} BLOCKED
+12-25 06:18:08.532   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{6a2d430 com.google.android.googlequicksearchbox/10143} BLOCKED
+12-25 06:18:08.532   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{d1b28a9 com.google.android.onetimeinitializer/10128} BLOCKED
+12-25 06:18:08.532   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{6a9fe2e com.google.android.ext.shared/10120} BLOCKED
+12-25 06:18:08.532   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{7676dcf com.android.virtualmachine.res/10205} BLOCKED
+12-25 06:18:08.532   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{799035c com.android.managedprovisioning.auto_generated_rro_product__/10021} BLOCKED
+12-25 06:18:08.532   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{54a665 com.android.carrierconfig.auto_generated_rro_vendor__/10087} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{5dbcf3a com.google.android.server.deviceconfig.resources/10200} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{89717eb com.android.systemui.emulation.pixel_3_xl/10043} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{c60f948 com.android.systemui.emulation.pixel_4_xl/10068} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{6ee43e1 com.android.systemui.emulation.pixel_fold/10019} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{d27a506 com.android.providers.telephony.auto_generated_characteristics_rro/10017} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{6cd47c7 com.android.simappdialog.auto_generated_rro_product__/10027} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{c3061f4 com.android.htmlviewer/10115} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{52a3d1d com.google.android.health.connect.backuprestore/10190} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{3090b92 com.android.systemui.auto_generated_rro_product__/10040} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{14c9963 com.google.android.apps.messaging/10139} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{9eba960 com.google.android.soundpicker/10162} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{7328e19 com.google.android.marvin.talkbackoverlay/10085} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{8284ede com.google.android.configupdater/10135} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{ee568bf com.android.internal.emulation.pixel_3a_xl/10020} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{51fb8c com.android.internal.emulation.pixel_6_pro/10067} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{7d4f2d5 com.android.internal.emulation.pixel_7_pro/10071} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{d667aea com.android.internal.emulation.pixel_8_pro/10050} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{911d1db com.android.internal.emulation.pixel_9_pro/10011} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{4e94478 com.android.internal.emulation.pixel_3a/10007} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{6fee751 com.android.internal.emulation.pixel_4a/10045} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{ea95bb6 com.android.internal.emulation.pixel_6a/10075} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{cd1b0b7 com.android.internal.emulation.pixel_7a/10077} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{daa3024 com.android.internal.emulation.pixel_8a/10006} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{bf9a78d com.google.android.overlay.googlewebview/10049} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{e677d42 com.google.android.apps.safetyhub/10130} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{d46a153 com.google.android.hotspot2.osulogin/10186} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{56c2a90 com.android.simappdialog/10118} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{f662f89 com.android.internal.display.cutout.emulation.hole/10052} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{df42b8e com.android.internal.display.cutout.emulation.tall/10012} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{40fffaf com.android.internal.systemui.navbar.threebutton/10064} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{b115fbc com.android.camera2/10157} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{8f93b45 com.android.internal.ranchu.commonoverlay/10054} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{e8b729a com.android.systemui.auto_generated_rro_vendor__/10088} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{b66e7cb com.google.android.deskclock/10148} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{772bba8 com.android.internal.systemui.navbar.twobutton/10001} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{cf746c1 com.google.android.as/10138} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{71e1e66 com.google.android.gm/10150} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{dfa35a7 com.android.compos.payload/10192} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{60bea54 com.android.systemui.emulation.pixel_3/10024} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{5708dfd com.android.systemui.emulation.pixel_4/10038} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{addbaf2 com.android.systemui.emulation.pixel_5/10072} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{88a8543 com.android.systemui.emulation.pixel_6/10039} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{c6757c0 com.android.systemui.emulation.pixel_7/10032} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{33d0cf9 com.android.systemui.emulation.pixel_8/10055} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{c88943e com.android.systemui.emulation.pixel_9/10036} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{946329f com.android.printspooler/10127} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{c4a2fec com.google.android.connectivity.resources.goldfish.overlay/10086} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{2b87fb5 com.android.dreams.basic/10114} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{a75b64a com.google.android.networkstack.tethering.emulator/10029} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{8e559bb com.android.providers.settings.auto_generated_rro_product__/10079} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{ca05ed8 com.google.android.as.oss/10131} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{3e6231 com.android.traceur.auto_generated_rro_product__/10028} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{f60ed16 com.android.internal.emulation.pixel_9_pro_fold/10057} BLOCKED
+12-25 06:18:08.533   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{985d697 com.google.android.devicelockcontroller/10194} BLOCKED
+12-25 06:18:08.534   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{5289084 com.google.android.dialer/10129} BLOCKED
+12-25 06:18:08.534   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{865f06d com.android.internal.emulation.pixel_3/10014} BLOCKED
+12-25 06:18:08.534   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{3f6c4a2 com.android.internal.emulation.pixel_4/10058} BLOCKED
+12-25 06:18:08.534   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{7474533 com.android.internal.emulation.pixel_5/10060} BLOCKED
+12-25 06:18:08.534   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{8e030f0 com.android.internal.emulation.pixel_6/10023} BLOCKED
+12-25 06:18:08.534   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{ffe2669 com.android.internal.emulation.pixel_7/10015} BLOCKED
+12-25 06:18:08.534   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{d2088ee com.android.internal.emulation.pixel_8/10030} BLOCKED
+12-25 06:18:08.534   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{6a7018f com.android.internal.emulation.pixel_9/10056} BLOCKED
+12-25 06:18:08.534   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{b2f6c1c com.google.android.captiveportallogin/10119} BLOCKED
+12-25 06:18:08.534   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{fc9c025 android.auto_generated_characteristics_rro/10053} BLOCKED
+12-25 06:18:08.534   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{31045fa com.google.android.appsearch.apk/10193} BLOCKED
+12-25 06:18:08.534   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{c9c27ab com.android.musicfx/10094} BLOCKED
+12-25 06:18:08.534   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{bd52e08 com.google.android.apps.docs/10165} BLOCKED
+12-25 06:18:08.534   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{fa22ef5 com.google.android.apps.maps/10155} BLOCKED
+12-25 06:18:08.534   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{ffb39a1 com.google.android.markup/10154} BLOCKED
+12-25 06:18:08.534   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{d0cc7c6 com.google.android.rkpdapp/10188} BLOCKED
+12-25 06:18:08.534   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{c739387 com.google.android.contacts/10158} BLOCKED
+12-25 06:18:08.534   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{59322b4 com.android.server.telecom.auto_generated_rro_product__/10037} BLOCKED
+12-25 06:18:08.534   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{f70cedd com.android.phone.auto_generated_characteristics_rro/10022} BLOCKED
+12-25 06:18:08.534   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{dfd9a52 com.google.android.overlay.googleconfig/10080} BLOCKED
+12-25 06:18:08.534   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{76be123 com.android.chrome/10145} BLOCKED
+12-25 06:18:08.534   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{b99b620 com.android.bips.auto_generated_rro_product__/10048} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{2b07bd9 com.google.android.apps.customization.pixel/10152} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{db7099e com.google.android.tag/10099} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{a116c7f com.google.android.overlay.permissioncontroller/10062} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{1b4144c com.google.android.partnersetup/10133} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{6a3fc95 com.google.android.apps.wallpaper.nexus/10159} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{b0621aa com.google.android.apps.nexuslauncher/10178} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{35a519b com.android.theme.font.notoserifsource/10044} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{b342938 com.google.android.safetycenter.resources/10198} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{314cd11 com.android.internal.display.cutout.emulation.waterfall/10034} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{27cae76 com.android.internal.systemui.navbar.transparent/10066} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{1826c77 com.google.android.connectivity.resources/10197} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{c9ea0e4 com.android.providers.contacts.auto_generated_rro_product__/10008} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{8e8294d com.google.android.feedback/10173} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{5fd3c02 com.google.android.printservice.recommendation/10121} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{a75913 com.google.android.apps.photos/10168} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{12e4839 com.google.android.calendar/10161} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{c16e750 com.google.android.documentsui/10096} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{81b0d49 com.android.systemui.emulation.pixel_3a_xl/10081} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{107164e com.android.systemui.emulation.pixel_6_pro/10035} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{724736f com.android.systemui.emulation.pixel_7_pro/10063} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{c8b287c com.android.systemui.emulation.pixel_8_pro/10074} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{97e3505 com.android.systemui.emulation.pixel_9_pro/10041} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{5c2495a com.android.carrierconfig.auto_generated_rro_product__/10005} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{baed78b com.android.devicediagnostics.auto_generated_rro_product__/10065} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{fa05068 com.android.providers.partnerbookmarks/10113} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{8321c81 com.android.wallpaper.livepicker/10097} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{ecba126 com.android.providers.telephony.auto_generated_rro_product__/10033} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{1316167 com.android.phone.auto_generated_rro_vendor__/10089} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{a5e0b14 com.android.imsserviceentitlement/10137} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{6e2ffbd com.android.internal.emulation.pixel_9_pro_xl/10010} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{1c0a9b2 com.google.android.healthconnect.controller/10189} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{468ad03 com.android.internal.emulation.pixel_2_xl/10000} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{89ac480 com.android.internal.emulation.pixel_3_xl/10083} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{cc4dab9 com.android.internal.emulation.pixel_4_xl/10047} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{e8baefe com.android.internal.emulation.pixel_fold/10013} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{73f165f com.android.bookmarkprovider/10112} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{b27a8ac com.google.android.overlay.pixelconfigcommon/10004} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{64f6975 com.android.systemui.accessibility.accessibilitymenu.auto_generated_rro_product__/10046} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{76fbd0a com.android.systemui.emulation.pixel_3a/10078} BLOCKED
+12-25 06:18:08.535   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{5e8b97b com.android.systemui.emulation.pixel_4a/10042} BLOCKED
+12-25 06:18:08.540   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{1bf7257 com.android.systemui.emulation.pixel_6a/10073} BLOCKED
+12-25 06:18:08.540   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{9a46144 com.android.systemui.emulation.pixel_7a/10084} BLOCKED
+12-25 06:18:08.540   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{f38522d com.android.systemui.emulation.pixel_8a/10076} BLOCKED
+12-25 06:18:08.540   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{fd2e362 com.google.android.settings.intelligence/10140} BLOCKED
+12-25 06:18:08.540   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{7605719 com.google.android.projection.gearhead/10134} BLOCKED
+12-25 06:18:08.540   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{ddedcf3 com.google.android.uwb.resources/10196} BLOCKED
+12-25 06:18:08.540   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{4e4e3de com.android.cts.ctsshim/10204} BLOCKED
+12-25 06:18:08.540   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{6284db0 com.google.android.wifi.resources/10185} BLOCKED
+12-25 06:18:08.540   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{cf4e429 com.google.android.wifi.dialog/10187} BLOCKED
+12-25 06:18:08.540   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{27fd3ae com.android.wallpaper/10176} BLOCKED
+12-25 06:18:08.540   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{980554f com.android.microdroid.empty_payload/10206} BLOCKED
+12-25 06:18:08.540   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{fbc94dc com.google.android.apps.wallpaper/10177} BLOCKED
+12-25 06:18:08.540   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{6ce99e5 com.google.android.odad/10132} BLOCKED
+12-25 06:18:08.540   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{4f97cba com.android.settings.auto_generated_rro_product__/10061} BLOCKED
+12-25 06:18:08.540   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{416f76b com.android.systemui.emulation.pixel_9_pro_xl/10031} BLOCKED
+12-25 06:18:08.540   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{4ec22c8 com.android.companiondevicemanager.auto_generated_characteristics_rro/10059} BLOCKED
+12-25 06:18:08.540   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{9d3ef61 com.android.internal.systemui.navbar.gestural/10025} BLOCKED
+12-25 06:18:08.541   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{832aa86 com.google.android.apps.youtube.music/10163} BLOCKED
+12-25 06:18:08.541   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{72b9f47 com.android.bluetoothmidiservice/10117} BLOCKED
+12-25 06:18:08.541   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{4a374 com.android.storagemanager.auto_generated_rro_product__/10018} BLOCKED
+12-25 06:18:08.541   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{b7f209d com.google.android.cellbroadcastreceiver/10195} BLOCKED
+12-25 06:18:08.541   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{77ee912 com.android.phone.auto_generated_rro_product__/10009} BLOCKED
+12-25 06:18:08.541   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{1f8e8e3 com.android.systemui.emulation.pixel_9_pro_fold/10026} BLOCKED
+12-25 06:18:08.541   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{8282e0 android.auto_generated_rro_product__/10003} BLOCKED
+12-25 06:18:08.541   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{4b22999 com.google.android.inputmethod.latin/10149} BLOCKED
+12-25 06:18:08.541   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{dde845e android.auto_generated_rro_vendor__/10090} BLOCKED
+12-25 06:18:08.541   551   874 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{2c7303f com.google.android.apps.restore/10136} BLOCKED
+12-25 06:18:08.589  2013  2013 D nativeloader: Load /system/lib64/libwebviewchromium_plat_support.so using ns clns-9 from class loader (caller=/data/app/~~MQWLyYQvgE1smCE9U372nw==/com.google.android.webview-zb-gfMVgm959a9_s3CV8wA==/WebViewGoogle.apk): ok
+12-25 06:18:08.635  2013  2095 I chromium: [1225/061808.632294:INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-25 06:18:08.639  2013  2095 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.tomsadira.deepdown/app_webview/variations_seed_new"
+12-25 06:18:08.639  2013  2095 I chromium: [1225/061808.639079:INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-25 06:18:08.639  2013  2095 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.tomsadira.deepdown/app_webview/variations_seed"
+12-25 06:18:08.800   551   589 I ActivityManager: Start proc 2102:com.google.android.webview:webview_service/u0a151 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-25 06:18:08.907   551   589 I ActivityManager: Start proc 2123:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {com.tomsadira.deepdown/org.chromium.content.app.SandboxedProcessService0:0}
+12-25 06:18:09.042   551   876 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10209, mPackageName='com.tomsadira.deepdown, mAppProcessToken='null'}
+12-25 06:18:09.056   551   849 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10209 package com.tomsadira.deepdown isStopped false
+12-25 06:18:09.110  2013  2114 W chromium: [WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+12-25 06:18:09.475   551   579 I BLASTSyncEngine: Unfinished container: Task{ec8128d #8 type=standard A=10209:com.tomsadira.deepdown}
+12-25 06:18:09.475   551   579 I BLASTSyncEngine:   ActivityRecord{a9d0b78 u0 com.tomsadira.deepdown/.MainActivity t8} is relaunching
+12-25 06:18:09.479   551   579 I BLASTSyncEngine:   Window{cc5db6d u0 Splash Screen com.tomsadira.deepdown} DRAW_PENDING
+12-25 06:18:09.502  2123  2123 I cr_WebViewApkApp: Launched version=124.0.6367.219 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-25 06:18:09.535   551  1194 W InputManager-JNI: Input channel object '163ff5a com.tomsadira.deepdown/com.tomsadira.deepdown.MainActivity (client)' was disposed without first being removed with the input manager!
+12-25 06:18:09.731   551   569 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~C_q-UNPSUagPR_dHM10XrQ==/com.tomsadira.deepdown-ApnT-pYl0P3A5RC2TdMf_g==/base.apk' with 1 weak references
+12-25 06:18:09.809   551  1455 D CoreBackPreview: Window{60be8e0 u0 com.tomsadira.deepdown/com.tomsadira.deepdown.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@aa0ab27, mPriority=0, mIsAnimationCallback=false}
+12-25 06:18:10.300  1487  1487 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.tomsadira.deepdown], userId:[0], reason:[package is added.].
+12-25 06:18:10.433   551   645 I WindowManager: finishDrawing of relaunch: Window{60be8e0 u0 com.tomsadira.deepdown/com.tomsadira.deepdown.MainActivity} 2922ms
+12-25 06:18:10.545   551   678 I ImeTracker: com.tomsadira.deepdown:7263d0e5: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-25 06:18:10.545   551   678 I ImeTracker: com.tomsadira.deepdown:7263d0e5: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-25 06:18:10.562  1342  1342 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=com.tomsadira.deepdown, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-25 06:18:10.568   551  1457 W PackageConfigPersister: App-specific configuration not found for packageName: com.tomsadira.deepdown and userId: 0
+12-25 06:18:10.814  2123  2174 W chromium: [WARNING:runtime_features.cc(694)] SharedStorage for M118+ cannot be enabled in this configuration. Use --enable-features=SharedStorageAPI,SharedStorageAPIM118 in addition.
+12-25 06:18:10.815  2123  2174 W chromium: [WARNING:runtime_features.cc(730)] AttributionReportingCrossAppWeb cannot be enabled in this configuration. Use --enable-features=ConversionMeasurement,AttributionReportingCrossAppWeb in addition.
+12-25 06:18:10.834   551   576 W ziparchive: Unable to open '/data/app/~~C_q-UNPSUagPR_dHM10XrQ==/com.tomsadira.deepdown-ApnT-pYl0P3A5RC2TdMf_g==/base.dm': No such file or directory
+12-25 06:18:10.890   551   576 I ActivityTaskManager: Displayed com.tomsadira.deepdown/.MainActivity for user 0: +3s815ms
+12-25 06:18:10.992  2013  2017 I sadira.deepdown: Compiler allocated 5174KB to compile void android.view.ViewRootImpl.performTraversals()
+12-25 06:18:11.328   551  1217 D CoreBackPreview: Window{cc5db6d u0 Splash Screen com.tomsadira.deepdown}: Setting back callback null
+12-25 06:18:11.354   551  1457 W InputManager-JNI: Input channel object 'cc5db6d Splash Screen com.tomsadira.deepdown (client)' was disposed without first being removed with the input manager!
+12-25 06:18:11.714   551   864 D ShortcutService: adding package: com.tomsadira.deepdown userId0
+12-25 06:18:11.714   551   864 D ShortcutService: handlePackageAdded: com.tomsadira.deepdown user=0
+12-25 06:18:11.714   551   864 D ShortcutService: rescanPackageIfNeeded 0@com.tomsadira.deepdown, forceRescan=true , isNewApp=true
+12-25 06:18:11.714   551   864 D ShortcutService: Package com.tomsadira.deepdown has 0 manifest shortcut(s), and 0 share target(s)
+12-25 06:18:12.524  1058  1058 D CarrierSvcBindHelper: onPackageAdded: com.tomsadira.deepdown
+12-25 06:18:12.661  1058  1271 D ImsResolver: maybeAddedImsService, packageName: com.tomsadira.deepdown
+12-25 06:18:13.512   904   904 I SafetyLabelChangedBroadcastReceiver: received broadcast packageName: com.tomsadira.deepdown, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+12-25 06:18:13.558   551   615 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{ceb0a1b com.google.android.googlequicksearchbox/10143} BLOCKED
+12-25 06:18:13.559   551   615 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{909b7b8 com.google.android.as/10138} BLOCKED
+12-25 06:18:13.559   551   615 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{4b22999 com.google.android.inputmethod.latin/10149} BLOCKED
+12-25 06:18:14.629  1202  1243 I Launcher.IconCache: Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{com.tomsadira.deepdown/com.tomsadira.deepdown.MainActivity}
+12-25 06:18:15.693  1487  1496 W ogle.android.as: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~C_q-UNPSUagPR_dHM10XrQ==/com.tomsadira.deepdown-ApnT-pYl0P3A5RC2TdMf_g==/base.apk' with 1 weak references
+12-25 06:18:16.398   551   589 I ActivityManager: Start proc 2567:com.google.android.webview:webview_apk/u0a151 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-25 06:18:16.421   551   652 W JobServiceContext: Sending onNetworkChanged for a job that isn't started. JobStatus{d4bbbec #u0a151/110 com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService u=0 s=10151 NET READY}
+12-25 06:18:16.422  2102  2102 W JobService: onNetworkChanged() not implemented in org.chromium.android_webview.services.AwVariationsSeedFetcher. Must override in a subclass.
+12-25 06:18:16.902   551  1645 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{830e047 com.google.android.documentsui/10096} BLOCKED
+12-25 06:18:17.240  1202  1209 W s.nexuslauncher: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~C_q-UNPSUagPR_dHM10XrQ==/com.tomsadira.deepdown-ApnT-pYl0P3A5RC2TdMf_g==/base.apk' with 1 weak references
+12-25 06:18:17.632  2567  2567 W JobService: onNetworkChanged() not implemented in org.chromium.android_webview.nonembedded.AwComponentUpdateService. Must override in a subclass.
+12-25 06:18:17.854  2600  2655 D nativeloader: Load /data/app/~~Pc5GmMzJngSbGArMR89Q0Q==/com.android.chrome-ZW_HHe3mGFWtOQY7YSq0Ag==/Chrome.apk!/lib/x86_64/libchromium_android_linker.so using ns clns-8 from class loader (caller=/data/app/~~Pc5GmMzJngSbGArMR89Q0Q==/com.android.chrome-ZW_HHe3mGFWtOQY7YSq0Ag==/Chrome.apk): ok
+12-25 06:18:18.075  2567  2612 W cr_AWNetworkFetcherTask: 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-636771938:56)
+12-25 06:18:19.034  1202  1243 D PackageUpdatedTask: Package updated: mOp=ADD packages=[com.tomsadira.deepdown]
+12-25 06:18:19.560  1342  1342 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=com.tomsadira.deepdown, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=12000000, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-25 06:18:19.567   551  1217 W PackageConfigPersister: App-specific configuration not found for packageName: com.tomsadira.deepdown and userId: 0
+12-25 06:18:22.053  1581  2826 W chromium: [1225/061822.053105:WARNING:url_request_context_config.cc(716)] Unrecognized Cronet experimental option "enable_telemetry" with params "false
+12-25 06:18:22.053  1581  2826 W chromium: 
+12-25 06:18:22.533   901   912 W ndroid.systemui: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~C_q-UNPSUagPR_dHM10XrQ==/com.tomsadira.deepdown-ApnT-pYl0P3A5RC2TdMf_g==/base.apk' with 1 weak references
+12-25 06:18:23.703   551  1446 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{5dd4d64 com.google.android.settings.intelligence/10140} BLOCKED
+12-25 06:18:23.752   551  1455 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{dcb51ef com.google.android.settings.intelligence/10140} BLOCKED
+12-25 06:18:24.126   551   615 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{67d4a26 com.google.android.googlequicksearchbox/10143} BLOCKED
+12-25 06:18:24.127   551   615 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{f545667 com.google.android.partnersetup/10133} BLOCKED
+12-25 06:18:24.127   551   615 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{3e65c14 com.google.android.cellbroadcastreceiver/10195} BLOCKED
+12-25 06:18:25.707  2013  2018 W sadira.deepdown: Cleared Reference was only reachable from finalizer (only reported once)
+12-25 06:18:25.731  2013  2018 I sadira.deepdown: Background concurrent mark compact GC freed 3000KB AllocSpace bytes, 8(244KB) LOS objects, 49% free, 2910KB/5820KB, paused 85us,6.204ms total 43.339ms
+12-25 06:18:25.803  2013  2020 W sadira.deepdown: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~MQWLyYQvgE1smCE9U372nw==/com.google.android.webview-zb-gfMVgm959a9_s3CV8wA==/WebViewGoogle.apk' with 2 weak references
+12-25 06:18:26.142  1202  1209 W s.nexuslauncher: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~C_q-UNPSUagPR_dHM10XrQ==/com.tomsadira.deepdown-ApnT-pYl0P3A5RC2TdMf_g==/base.apk' with 1 weak references
+12-25 06:18:28.649   551  1441 I AppsFilter: interaction: PackageSetting{a6dfad7 com.tomsadira.deepdown/10209} -> PackageSetting{8151ad com.google.android.devicelockcontroller/10194} BLOCKED
+12-25 06:18:31.229  1319  3197 I Blockstore: [DataStoreImpl] Clearing Blockstore Data for package com.tomsadira.deepdown [CONTEXT service_id=258 ]
+12-25 06:18:31.737  1068  1074 W ndroid.settings: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~C_q-UNPSUagPR_dHM10XrQ==/com.tomsadira.deepdown-ApnT-pYl0P3A5RC2TdMf_g==/base.apk' with 1 weak references
+12-25 06:18:32.972  1188  2478 I FontLog : Package com.tomsadira.deepdown has no metadata [CONTEXT service_id=132 ]
+12-25 06:18:34.082   551   962 I ActivityManager: Force stopping com.tomsadira.deepdown appid=10209 user=0: from pid 3345
+12-25 06:18:34.088   551   962 I ActivityManager: Killing 2013:com.tomsadira.deepdown/u0a209 (adj 0): stop com.tomsadira.deepdown due to from pid 3345
+12-25 06:18:34.106  2123  2123 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 06:18:34.107   551   962 W ActivityTaskManager: Force removing ActivityRecord{a9d0b78 u0 com.tomsadira.deepdown/.MainActivity t8 f}}: app died, no saved state
+12-25 06:18:34.108   901   983 V WindowManagerShell: Transition requested (#14): android.os.BinderProxy@36e73bf TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=com.tomsadira.deepdown/.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{com.tomsadira.deepdown/com.tomsadira.deepdown.MainActivity} numActivities=0 lastActiveTime=34943 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@205aa8c} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= falseisLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false topActivityEligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatControlState=hidden freeformCameraCompatMode=inactive}}}, pipTask = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 14 }
+12-25 06:18:34.127   551  1457 I ImeTracker: com.tomsadira.deepdown:334163cd: onRequestHide at ORIGIN_SERVER reason HIDE_REMOVE_CLIENT fromUser false
+12-25 06:18:34.129   551  1457 I ImeTracker: com.tomsadira.deepdown:334163cd: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-25 06:18:34.149   551   573 I WindowManager: WIN DEATH: Window{60be8e0 u0 com.tomsadira.deepdown/com.tomsadira.deepdown.MainActivity}
+12-25 06:18:34.149   551   573 W InputManager-JNI: Input channel object '60be8e0 com.tomsadira.deepdown/com.tomsadira.deepdown.MainActivity (client)' was disposed without first being removed with the input manager!
+12-25 06:18:34.161   551   962 I ActivityManager: Killing 2123:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a209i0 (adj 0): isolated not needed
+12-25 06:18:34.181   551   615 I AppsFilter: interaction: PackageSetting{c6d1e59 com.tomsadira.deepdown/10209} -> PackageSetting{e61fa3 com.google.android.youtube/10167} BLOCKED
+12-25 06:18:34.181   551   615 I AppsFilter: interaction: PackageSetting{c6d1e59 com.tomsadira.deepdown/10209} -> PackageSetting{b8b3a1e com.google.android.googlequicksearchbox/10143} BLOCKED
+12-25 06:18:34.181   551   615 I AppsFilter: interaction: PackageSetting{c6d1e59 com.tomsadira.deepdown/10209} -> PackageSetting{73112ff com.android.camera2/10157} BLOCKED
+12-25 06:18:34.181   551   615 I AppsFilter: interaction: PackageSetting{c6d1e59 com.tomsadira.deepdown/10209} -> PackageSetting{3e8f8cc com.google.android.devicelockcontroller/10194} BLOCKED
+12-25 06:18:34.181   551   615 I AppsFilter: interaction: PackageSetting{c6d1e59 com.tomsadira.deepdown/10209} -> PackageSetting{65aeb32 com.google.android.apps.maps/10155} BLOCKED
+12-25 06:18:34.181   551   615 I AppsFilter: interaction: PackageSetting{c6d1e59 com.tomsadira.deepdown/10209} -> PackageSetting{fc84715 com.google.android.rkpdapp/10188} BLOCKED
+12-25 06:18:34.181   551   615 I AppsFilter: interaction: PackageSetting{c6d1e59 com.tomsadira.deepdown/10209} -> PackageSetting{d2cda2a com.google.android.settings.intelligence/10140} BLOCKED
+12-25 06:18:34.192   551   962 I AppsFilter: interaction: PackageSetting{980554f com.android.microdroid.empty_payload/10206} -> PackageSetting{c6d1e59 com.tomsadira.deepdown/10209} BLOCKED
+12-25 06:18:34.195   551  1446 V ActivityManager: Got obituary of 2013:com.tomsadira.deepdown
+12-25 06:18:34.330   551  2001 I AppsFilter: interaction: PackageSetting{c6d1e59 com.tomsadira.deepdown/10209} -> PackageSetting{6f2f48 com.google.android.healthconnect.controller/10189} BLOCKED
+12-25 06:18:34.349  1319  1327 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~C_q-UNPSUagPR_dHM10XrQ==/com.tomsadira.deepdown-ApnT-pYl0P3A5RC2TdMf_g==/base.apk' with 1 weak references
+12-25 06:18:34.375   551   645 I ActivityTaskManager: Add Task{ec8128d #8 type=standard A=10209:com.tomsadira.deepdown} to hidden list because adding Task{a746d89 #9 type=standard A=10209:com.tomsadira.deepdown}
+12-25 06:18:34.378   551   645 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.tomsadira.deepdown/.MainActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-25 06:18:34.461   551   962 D CoreBackPreview: Window{acbcaa2 u0 Splash Screen com.tomsadira.deepdown}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@7dba6f0, mPriority=0, mIsAnimationCallback=false}
+12-25 06:18:34.763  3378  3378 I sadira.deepdown: Late-enabling -Xcheck:jni
+12-25 06:18:34.776   551   589 I ActivityManager: Start proc 3378:com.tomsadira.deepdown/u0a209 for next-top-activity {com.tomsadira.deepdown/com.tomsadira.deepdown.MainActivity}
+12-25 06:18:34.803  3378  3378 I sadira.deepdown: Using CollectorTypeCMC GC.
+12-25 06:18:34.804  3378  3378 W sadira.deepdown: Unexpected CPU variant for x86: x86_64.
+12-25 06:18:34.804  3378  3378 W sadira.deepdown: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-25 06:18:34.878   551   874 I AppsFilter: interaction: PackageSetting{c6d1e59 com.tomsadira.deepdown/10209} -> PackageSetting{8345b89 com.google.android.apps.messaging/10139} BLOCKED
+12-25 06:18:34.879   551   579 I AppsFilter: interaction: PackageSetting{980554f com.android.microdroid.empty_payload/10206} -> PackageSetting{724e78e com.tomsadira.deepdown/10209} BLOCKED
+12-25 06:18:34.941   551  1455 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{881c0a2 com.google.android.apps.safetyhub/10130} BLOCKED
+12-25 06:18:35.112  3378  3378 W ziparchive: Unable to open '/data/app/~~C_q-UNPSUagPR_dHM10XrQ==/com.tomsadira.deepdown-ApnT-pYl0P3A5RC2TdMf_g==/base.dm': No such file or directory
+12-25 06:18:35.112  3378  3378 W ziparchive: Unable to open '/data/app/~~C_q-UNPSUagPR_dHM10XrQ==/com.tomsadira.deepdown-ApnT-pYl0P3A5RC2TdMf_g==/base.dm': No such file or directory
+12-25 06:18:35.114  3378  3378 D nativeloader: Configuring clns-7 for other apk /data/app/~~C_q-UNPSUagPR_dHM10XrQ==/com.tomsadira.deepdown-ApnT-pYl0P3A5RC2TdMf_g==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~C_q-UNPSUagPR_dHM10XrQ==/com.tomsadira.deepdown-ApnT-pYl0P3A5RC2TdMf_g==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.tomsadira.deepdown
+12-25 06:18:35.578  3378  3378 W sadira.deepdown: Entry not found
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{c8b7fc4 com.android.cts.priv.ctsshim/10203} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{e61fa3 com.google.android.youtube/10167} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{5f765e2 com.android.internal.display.cutout.emulation.corner/10002} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{a2d6d73 com.android.internal.display.cutout.emulation.double/10082} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{80c30b com.google.android.googlequicksearchbox/10143} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{d1b28a9 com.google.android.onetimeinitializer/10128} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{6a9fe2e com.google.android.ext.shared/10120} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{7676dcf com.android.virtualmachine.res/10205} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{799035c com.android.managedprovisioning.auto_generated_rro_product__/10021} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{54a665 com.android.carrierconfig.auto_generated_rro_vendor__/10087} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{5dbcf3a com.google.android.server.deviceconfig.resources/10200} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{89717eb com.android.systemui.emulation.pixel_3_xl/10043} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{c60f948 com.android.systemui.emulation.pixel_4_xl/10068} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{6ee43e1 com.android.systemui.emulation.pixel_fold/10019} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{d27a506 com.android.providers.telephony.auto_generated_characteristics_rro/10017} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{6cd47c7 com.android.simappdialog.auto_generated_rro_product__/10027} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{c3061f4 com.android.htmlviewer/10115} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{52a3d1d com.google.android.health.connect.backuprestore/10190} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{3090b92 com.android.systemui.auto_generated_rro_product__/10040} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{8345b89 com.google.android.apps.messaging/10139} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{9eba960 com.google.android.soundpicker/10162} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{7328e19 com.google.android.marvin.talkbackoverlay/10085} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{8284ede com.google.android.configupdater/10135} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{ee568bf com.android.internal.emulation.pixel_3a_xl/10020} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{51fb8c com.android.internal.emulation.pixel_6_pro/10067} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{7d4f2d5 com.android.internal.emulation.pixel_7_pro/10071} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{d667aea com.android.internal.emulation.pixel_8_pro/10050} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{911d1db com.android.internal.emulation.pixel_9_pro/10011} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{4e94478 com.android.internal.emulation.pixel_3a/10007} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{6fee751 com.android.internal.emulation.pixel_4a/10045} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{ea95bb6 com.android.internal.emulation.pixel_6a/10075} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{cd1b0b7 com.android.internal.emulation.pixel_7a/10077} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{daa3024 com.android.internal.emulation.pixel_8a/10006} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{bf9a78d com.google.android.overlay.googlewebview/10049} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{881c0a2 com.google.android.apps.safetyhub/10130} BLOCKED
+12-25 06:18:35.589   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{d46a153 com.google.android.hotspot2.osulogin/10186} BLOCKED
+12-25 06:18:35.590   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{56c2a90 com.android.simappdialog/10118} BLOCKED
+12-25 06:18:35.590   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{f662f89 com.android.internal.display.cutout.emulation.hole/10052} BLOCKED
+12-25 06:18:35.590   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{df42b8e com.android.internal.display.cutout.emulation.tall/10012} BLOCKED
+12-25 06:18:35.590   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{40fffaf com.android.internal.systemui.navbar.threebutton/10064} BLOCKED
+12-25 06:18:35.590   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{73112ff com.android.camera2/10157} BLOCKED
+12-25 06:18:35.590   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{8f93b45 com.android.internal.ranchu.commonoverlay/10054} BLOCKED
+12-25 06:18:35.590   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{e8b729a com.android.systemui.auto_generated_rro_vendor__/10088} BLOCKED
+12-25 06:18:35.590   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{b66e7cb com.google.android.deskclock/10148} BLOCKED
+12-25 06:18:35.590   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{772bba8 com.android.internal.systemui.navbar.twobutton/10001} BLOCKED
+12-25 06:18:35.590   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{909b7b8 com.google.android.as/10138} BLOCKED
+12-25 06:18:35.590   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{71e1e66 com.google.android.gm/10150} BLOCKED
+12-25 06:18:35.590   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{dfa35a7 com.android.compos.payload/10192} BLOCKED
+12-25 06:18:35.590   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{60bea54 com.android.systemui.emulation.pixel_3/10024} BLOCKED
+12-25 06:18:35.590   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{5708dfd com.android.systemui.emulation.pixel_4/10038} BLOCKED
+12-25 06:18:35.590   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{addbaf2 com.android.systemui.emulation.pixel_5/10072} BLOCKED
+12-25 06:18:35.590   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{88a8543 com.android.systemui.emulation.pixel_6/10039} BLOCKED
+12-25 06:18:35.590   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{c6757c0 com.android.systemui.emulation.pixel_7/10032} BLOCKED
+12-25 06:18:35.590   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{33d0cf9 com.android.systemui.emulation.pixel_8/10055} BLOCKED
+12-25 06:18:35.590   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{c88943e com.android.systemui.emulation.pixel_9/10036} BLOCKED
+12-25 06:18:35.590   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{946329f com.android.printspooler/10127} BLOCKED
+12-25 06:18:35.590   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{c4a2fec com.google.android.connectivity.resources.goldfish.overlay/10086} BLOCKED
+12-25 06:18:35.590   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{2b87fb5 com.android.dreams.basic/10114} BLOCKED
+12-25 06:18:35.590   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{a75b64a com.google.android.networkstack.tethering.emulator/10029} BLOCKED
+12-25 06:18:35.590   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{8e559bb com.android.providers.settings.auto_generated_rro_product__/10079} BLOCKED
+12-25 06:18:35.590   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{ca05ed8 com.google.android.as.oss/10131} BLOCKED
+12-25 06:18:35.590   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{3e6231 com.android.traceur.auto_generated_rro_product__/10028} BLOCKED
+12-25 06:18:35.592   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{f60ed16 com.android.internal.emulation.pixel_9_pro_fold/10057} BLOCKED
+12-25 06:18:35.592   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{3e8f8cc com.google.android.devicelockcontroller/10194} BLOCKED
+12-25 06:18:35.592   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{5289084 com.google.android.dialer/10129} BLOCKED
+12-25 06:18:35.592   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{865f06d com.android.internal.emulation.pixel_3/10014} BLOCKED
+12-25 06:18:35.592   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{3f6c4a2 com.android.internal.emulation.pixel_4/10058} BLOCKED
+12-25 06:18:35.602   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{7474533 com.android.internal.emulation.pixel_5/10060} BLOCKED
+12-25 06:18:35.602   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{8e030f0 com.android.internal.emulation.pixel_6/10023} BLOCKED
+12-25 06:18:35.602   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{ffe2669 com.android.internal.emulation.pixel_7/10015} BLOCKED
+12-25 06:18:35.602   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{d2088ee com.android.internal.emulation.pixel_8/10030} BLOCKED
+12-25 06:18:35.602   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{6a7018f com.android.internal.emulation.pixel_9/10056} BLOCKED
+12-25 06:18:35.602   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{b2f6c1c com.google.android.captiveportallogin/10119} BLOCKED
+12-25 06:18:35.602   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{fc9c025 android.auto_generated_characteristics_rro/10053} BLOCKED
+12-25 06:18:35.602   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{31045fa com.google.android.appsearch.apk/10193} BLOCKED
+12-25 06:18:35.602   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{c9c27ab com.android.musicfx/10094} BLOCKED
+12-25 06:18:35.602   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{bd52e08 com.google.android.apps.docs/10165} BLOCKED
+12-25 06:18:35.602   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{65aeb32 com.google.android.apps.maps/10155} BLOCKED
+12-25 06:18:35.602   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{ffb39a1 com.google.android.markup/10154} BLOCKED
+12-25 06:18:35.602   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{fc84715 com.google.android.rkpdapp/10188} BLOCKED
+12-25 06:18:35.602   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{c739387 com.google.android.contacts/10158} BLOCKED
+12-25 06:18:35.602   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{59322b4 com.android.server.telecom.auto_generated_rro_product__/10037} BLOCKED
+12-25 06:18:35.602   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{f70cedd com.android.phone.auto_generated_characteristics_rro/10022} BLOCKED
+12-25 06:18:35.602   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{dfd9a52 com.google.android.overlay.googleconfig/10080} BLOCKED
+12-25 06:18:35.602   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{76be123 com.android.chrome/10145} BLOCKED
+12-25 06:18:35.602   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{b99b620 com.android.bips.auto_generated_rro_product__/10048} BLOCKED
+12-25 06:18:35.602   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{2b07bd9 com.google.android.apps.customization.pixel/10152} BLOCKED
+12-25 06:18:35.602   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{db7099e com.google.android.tag/10099} BLOCKED
+12-25 06:18:35.602   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{a116c7f com.google.android.overlay.permissioncontroller/10062} BLOCKED
+12-25 06:18:35.602   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{f545667 com.google.android.partnersetup/10133} BLOCKED
+12-25 06:18:35.602   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{6a3fc95 com.google.android.apps.wallpaper.nexus/10159} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{b0621aa com.google.android.apps.nexuslauncher/10178} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{35a519b com.android.theme.font.notoserifsource/10044} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{b342938 com.google.android.safetycenter.resources/10198} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{314cd11 com.android.internal.display.cutout.emulation.waterfall/10034} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{27cae76 com.android.internal.systemui.navbar.transparent/10066} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{1826c77 com.google.android.connectivity.resources/10197} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{c9ea0e4 com.android.providers.contacts.auto_generated_rro_product__/10008} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{8e8294d com.google.android.feedback/10173} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{5fd3c02 com.google.android.printservice.recommendation/10121} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{a75913 com.google.android.apps.photos/10168} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{12e4839 com.google.android.calendar/10161} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{830e047 com.google.android.documentsui/10096} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{81b0d49 com.android.systemui.emulation.pixel_3a_xl/10081} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{107164e com.android.systemui.emulation.pixel_6_pro/10035} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{724736f com.android.systemui.emulation.pixel_7_pro/10063} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{c8b287c com.android.systemui.emulation.pixel_8_pro/10074} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{97e3505 com.android.systemui.emulation.pixel_9_pro/10041} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{5c2495a com.android.carrierconfig.auto_generated_rro_product__/10005} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{baed78b com.android.devicediagnostics.auto_generated_rro_product__/10065} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{fa05068 com.android.providers.partnerbookmarks/10113} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{8321c81 com.android.wallpaper.livepicker/10097} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{ecba126 com.android.providers.telephony.auto_generated_rro_product__/10033} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{1316167 com.android.phone.auto_generated_rro_vendor__/10089} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{a5e0b14 com.android.imsserviceentitlement/10137} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{6e2ffbd com.android.internal.emulation.pixel_9_pro_xl/10010} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{6f2f48 com.google.android.healthconnect.controller/10189} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{468ad03 com.android.internal.emulation.pixel_2_xl/10000} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{89ac480 com.android.internal.emulation.pixel_3_xl/10083} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{cc4dab9 com.android.internal.emulation.pixel_4_xl/10047} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{e8baefe com.android.internal.emulation.pixel_fold/10013} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{73f165f com.android.bookmarkprovider/10112} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{b27a8ac com.google.android.overlay.pixelconfigcommon/10004} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{64f6975 com.android.systemui.accessibility.accessibilitymenu.auto_generated_rro_product__/10046} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{76fbd0a com.android.systemui.emulation.pixel_3a/10078} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{5e8b97b com.android.systemui.emulation.pixel_4a/10042} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{1bf7257 com.android.systemui.emulation.pixel_6a/10073} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{9a46144 com.android.systemui.emulation.pixel_7a/10084} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{f38522d com.android.systemui.emulation.pixel_8a/10076} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{d2cda2a com.google.android.settings.intelligence/10140} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{7605719 com.google.android.projection.gearhead/10134} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{ddedcf3 com.google.android.uwb.resources/10196} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{4e4e3de com.android.cts.ctsshim/10204} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{6284db0 com.google.android.wifi.resources/10185} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{cf4e429 com.google.android.wifi.dialog/10187} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{27fd3ae com.android.wallpaper/10176} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{980554f com.android.microdroid.empty_payload/10206} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{fbc94dc com.google.android.apps.wallpaper/10177} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{6ce99e5 com.google.android.odad/10132} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{4f97cba com.android.settings.auto_generated_rro_product__/10061} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{416f76b com.android.systemui.emulation.pixel_9_pro_xl/10031} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{4ec22c8 com.android.companiondevicemanager.auto_generated_characteristics_rro/10059} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{9d3ef61 com.android.internal.systemui.navbar.gestural/10025} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{832aa86 com.google.android.apps.youtube.music/10163} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{72b9f47 com.android.bluetoothmidiservice/10117} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{4a374 com.android.storagemanager.auto_generated_rro_product__/10018} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{3e65c14 com.google.android.cellbroadcastreceiver/10195} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{77ee912 com.android.phone.auto_generated_rro_product__/10009} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{1f8e8e3 com.android.systemui.emulation.pixel_9_pro_fold/10026} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{8282e0 android.auto_generated_rro_product__/10003} BLOCKED
+12-25 06:18:35.603   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{4b22999 com.google.android.inputmethod.latin/10149} BLOCKED
+12-25 06:18:35.604   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{dde845e android.auto_generated_rro_vendor__/10090} BLOCKED
+12-25 06:18:35.604   551  2001 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{2c7303f com.google.android.apps.restore/10136} BLOCKED
+12-25 06:18:35.919  3378  3378 D nativeloader: Load /system/lib64/libwebviewchromium_plat_support.so using ns clns-9 from class loader (caller=/data/app/~~MQWLyYQvgE1smCE9U372nw==/com.google.android.webview-zb-gfMVgm959a9_s3CV8wA==/WebViewGoogle.apk): ok
+12-25 06:18:35.981  3378  3462 E chromium: [ERROR:variations_seed_loader.cc(37)] Seed missing signature.
+12-25 06:18:35.981  3378  3462 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.tomsadira.deepdown/app_webview/variations_seed_new"
+12-25 06:18:35.982  3378  3462 I chromium: [INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-25 06:18:35.982  3378  3462 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.tomsadira.deepdown/app_webview/variations_seed"
+12-25 06:18:36.109   551   849 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10209 package com.tomsadira.deepdown isStopped false
+12-25 06:18:36.181  3378  3476 W chromium: [WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+12-25 06:18:36.192   551   849 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10209 package com.tomsadira.deepdown isStopped false
+12-25 06:18:36.346   551   589 I ActivityManager: Start proc 3489:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i1 for  {com.tomsadira.deepdown/org.chromium.content.app.SandboxedProcessService0:0}
+12-25 06:18:36.594  3489  3489 I cr_WebViewApkApp: Launched version=124.0.6367.219 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-25 06:18:36.751  1058  1058 D CarrierSvcBindHelper: onHandleForceStop: [com.tomsadira.deepdown]
+12-25 06:18:36.990  1202  1202 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=9, baseIntent=Intent { flg=0x10000000 cmp=com.tomsadira.deepdown/.MainActivity }
+12-25 06:18:37.097   551   576 V WindowManager: Sent Transition (#14) createdAt=12-25 06:18:34.107 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=com.tomsadira.deepdown/.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{com.tomsadira.deepdown/com.tomsadira.deepdown.MainActivity} numActivities=0 lastActiveTime=34943 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{bb5f047 Task{ec8128d #8 type=standard A=10209:com.tomsadira.deepdown}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= falseisLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false topActivityEligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatControlState=hidden freeformCameraCompatMode=inactive}}}, pipTask = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 14 }
+12-25 06:18:37.097   551   576 V WindowManager:         {WCT{RemoteToken{6ff3892 Task{a746d89 #9 type=standard A=10209:com.tomsadira.deepdown}}} m=OPEN f=MOVE_TO_TOP leash=Surface(name=Task=9)/@0xc0d86f4 sb=Rect(0, 0 - 1080, 2280) eb=Rect(0, 0 - 1080, 2280) d=0 taskParent=-1},
+12-25 06:18:37.097   551   576 V WindowManager:         {WCT{RemoteToken{bb5f047 Task{ec8128d #8 type=standard A=10209:com.tomsadira.deepdown}}} m=CLOSE f=NONE leash=Surface(name=Task=8)/@0x5476c04 sb=Rect(0, 0 - 1080, 2280) eb=Rect(0, 0 - 1080, 2280) d=0 taskParent=-1}
+12-25 06:18:37.124   551   580 W ActivityTaskManager: Unable to send transaction to client proc com.tomsadira.deepdown: no app thread
+12-25 06:18:37.793   551   571 W WindowManager: Exception thrown during dispatchAppVisibility Window{60be8e0 u0 com.tomsadira.deepdown/com.tomsadira.deepdown.MainActivity EXITING}
+12-25 06:18:38.304  3489  3539 W chromium: [WARNING:runtime_features.cc(694)] SharedStorage for M118+ cannot be enabled in this configuration. Use --enable-features=SharedStorageAPI,SharedStorageAPIM118 in addition.
+12-25 06:18:38.304  3489  3539 W chromium: [WARNING:runtime_features.cc(730)] AttributionReportingCrossAppWeb cannot be enabled in this configuration. Use --enable-features=ConversionMeasurement,AttributionReportingCrossAppWeb in addition.
+12-25 06:18:38.339   551  1445 D CoreBackPreview: Window{975477d u0 com.tomsadira.deepdown/com.tomsadira.deepdown.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@fe8f417, mPriority=0, mIsAnimationCallback=false}
+12-25 06:18:39.042   551   576 W ziparchive: Unable to open '/data/app/~~C_q-UNPSUagPR_dHM10XrQ==/com.tomsadira.deepdown-ApnT-pYl0P3A5RC2TdMf_g==/base.dm': No such file or directory
+12-25 06:18:39.051  1319  1327 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~C_q-UNPSUagPR_dHM10XrQ==/com.tomsadira.deepdown-ApnT-pYl0P3A5RC2TdMf_g==/base.apk' with 1 weak references
+12-25 06:18:39.084   551   576 I ActivityTaskManager: Displayed com.tomsadira.deepdown/.MainActivity for user 0: +4s809ms
+12-25 06:18:39.531   551  1194 W InputManager-JNI: Input channel object 'acbcaa2 Splash Screen com.tomsadira.deepdown (client)' was disposed without first being removed with the input manager!
+12-25 06:18:39.542   551  1193 D CoreBackPreview: Window{acbcaa2 u0 Splash Screen com.tomsadira.deepdown EXITING}: Setting back callback null
+12-25 06:18:39.551   551   678 I ImeTracker: com.tomsadira.deepdown:3c236822: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-25 06:18:39.556   551   678 I ImeTracker: com.tomsadira.deepdown:3c236822: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-25 06:18:39.586  1342  1342 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=com.tomsadira.deepdown, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-25 06:18:39.596   551   645 W PackageConfigPersister: App-specific configuration not found for packageName: com.tomsadira.deepdown and userId: 0
+12-25 06:18:41.026  3378  3385 I sadira.deepdown: Compiler allocated 5174KB to compile void android.view.ViewRootImpl.performTraversals()
+12-25 06:18:41.942  3378  3385 I sadira.deepdown: Compiler allocated 5417KB to compile void android.view.ViewRootImpl.performTraversals()
+12-25 06:18:43.114  3664  3687 D nativeloader: Load /data/app/~~Pc5GmMzJngSbGArMR89Q0Q==/com.android.chrome-ZW_HHe3mGFWtOQY7YSq0Ag==/Chrome.apk!/lib/x86_64/libchromium_android_linker.so using ns clns-8 from class loader (caller=/data/app/~~Pc5GmMzJngSbGArMR89Q0Q==/com.android.chrome-ZW_HHe3mGFWtOQY7YSq0Ag==/Chrome.apk): ok
+12-25 06:18:44.010  1373  1380 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~C_q-UNPSUagPR_dHM10XrQ==/com.tomsadira.deepdown-ApnT-pYl0P3A5RC2TdMf_g==/base.apk' with 1 weak references
+12-25 06:18:44.622  1581  3705 W chromium: [1225/061844.622762:WARNING:url_request_context_config.cc(716)] Unrecognized Cronet experimental option "enable_telemetry" with params "false
+12-25 06:18:44.622  1581  3705 W chromium: 
+12-25 06:18:44.750   551   615 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{80c30b com.google.android.googlequicksearchbox/10143} BLOCKED
+12-25 06:18:44.753   551   615 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{c194a6e com.google.android.apps.messaging/10139} BLOCKED
+12-25 06:18:44.755   551   615 I AppsFilter: interaction: PackageSetting{724e78e com.tomsadira.deepdown/10209} -> PackageSetting{a86650f com.google.android.apps.safetyhub/10130} BLOCKED
+12-25 06:18:45.169  1342  1342 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=com.tomsadira.deepdown, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=12000000, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-25 06:18:45.173   551  1646 W PackageConfigPersister: App-specific configuration not found for packageName: com.tomsadira.deepdown and userId: 0
+12-25 06:18:51.425  1319  1327 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~C_q-UNPSUagPR_dHM10XrQ==/com.tomsadira.deepdown-ApnT-pYl0P3A5RC2TdMf_g==/base.apk' with 1 weak references
+12-25 06:18:52.050  3403  3566 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-25 06:18:52.050  3403  3566 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-25 06:18:52.050  3403  3566 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-25 06:18:52.050  3403  3566 D StrictMode: 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-25 06:18:52.052  3403  3566 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-25 06:18:52.052  3403  3566 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-25 06:18:52.052  3403  3566 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-25 06:18:52.052  3403  3566 D StrictMode: 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-25 06:18:52.052  3403  3566 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-25 06:18:52.052  3403  3566 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-25 06:18:52.052  3403  3566 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-25 06:18:52.052  3403  3566 D StrictMode: 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-25 06:18:52.054  3403  3566 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-25 06:18:52.054  3403  3566 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-25 06:18:52.054  3403  3566 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-25 06:18:52.054  3403  3566 D StrictMode: 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-25 06:18:52.055  3403  3566 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-25 06:18:52.055  3403  3566 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-25 06:18:52.055  3403  3566 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-25 06:18:52.055  3403  3566 D StrictMode: 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-25 06:18:52.055  3403  3566 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-25 06:18:52.055  3403  3566 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-25 06:18:52.055  3403  3566 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-25 06:18:52.055  3403  3566 D StrictMode: 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-25 06:18:52.381  3403  3901 I cr_CronetUrlRequestContext: destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@cdfe408
