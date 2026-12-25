@@ -82,8 +82,11 @@ button:focus-visible,a:focus-visible{outline:4px solid currentColor;outline-offs
 @keyframes rise{from{opacity:0;transform:translateY(10px)}}
 @keyframes settle{from{transform:rotate(-30deg);opacity:0}20%{opacity:1}55%{transform:rotate(210deg)}76%{transform:rotate(165deg)}90%{transform:rotate(186deg)}to{transform:rotate(180deg)}}
 @keyframes slide{from{transform:translateX(-100%)}}
-.row{position:relative;background:#fff;color:#2B1512}
-.lang{position:absolute;right:0;top:0;height:100%;padding:0 max(24px,6vw);background:none;font-size:18px;opacity:.72}
+.pair.lead button{min-height:72px;font:700 23px/1.1 Gabarito,Figtree,sans-serif}
+.tops{display:flex;justify-content:space-between;gap:16px;background:#fff;color:#2B1512}#app .tops .layer{width:auto;flex:none;padding-inline:0;background:none;color:inherit;white-space:nowrap}
+.panel.group{align-content:start;padding-block:26px 30px}.panel.group h2{font-size:clamp(30px,8vw,44px);max-width:none}
+.chips{display:flex;flex-wrap:wrap;gap:10px}.chips button{min-height:48px;padding:8px 17px;border-radius:24px;background:#fff;color:#2B1512;font-size:19px;line-height:1.2}
+.chips button:focus-visible{outline-offset:3px;border-radius:24px}
 .brand{display:flex;align-items:center;gap:18px}.brand .logo{flex:none}.brand h1{font-size:clamp(38px,10.6vw,60px)}.brand p{padding-top:4px}
 /* breathe with me */
 .breathe{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:20px;text-align:center;padding-block:34px 30px;min-height:520px}
@@ -107,6 +110,7 @@ button:focus-visible,a:focus-visible{outline:4px solid currentColor;outline-offs
 .strip span{max-width:none!important}
 .pair{display:flex;background:#fff;color:#2B1512;border-top:2px solid #EFE9E7}
 .pair button{flex:1;min-height:58px;background:none;text-align:center;font-size:19px}
+.pair:not(.lead) button{flex:1 1 auto;padding:0 10px;font-size:18px;white-space:nowrap}
 .pair button+button{border-left:2px solid #EFE9E7}
 .said{background:#fff;color:#2B1512}
 .said{scroll-margin-bottom:80px}
@@ -146,7 +150,7 @@ button:focus-visible,a:focus-visible{outline:4px solid currentColor;outline-offs
   .panel:has(.near){padding-block:22px 16px!important}.panel:has(.near)+.tiles .t:first-child{padding-left:var(--g)}.panel:has(.near)+.tiles .t{min-height:104px}
   .strip{min-height:64px}.strip b{font-size:21px}.t.strip{padding-inline:var(--g)}
   .lang{padding:0 var(--g);font-size:16px}
-  .pair button{min-height:50px;font-size:17px}
+  .pair button{min-height:50px;font-size:17px}.pair:not(.lead) button{flex:1 1 0;font-size:17px}.tops{gap:34px;justify-content:start;padding-right:30px}
   .bar button{min-height:54px;font-size:18px}.bar .more{min-height:40px}.bar svg{width:22px;height:22px}
   .panel{padding-block:34px!important;gap:10px}
   .panel h1{font-size:68px!important}.panel h2{font-size:27px;max-width:22ch}.panel .near{font-size:20px}.panel p{font-size:19px;line-height:1.45;max-width:52ch}.panel .k{font-size:16px}
@@ -473,7 +477,7 @@ const TOP = [
 ];
 
 // Some feelings are reached more than one way. Each extra place opens the same page.
-const ALSO={"disgusted-wrong-violated":["scared-exposed","mad-wronged"],"disgusted-inward-selfloathing":["sad-onme"]};
+const ALSO={"disgusted-wrong-violated":["scared-exposed","mad-wronged"],"disgusted-inward-selfloathing":["sad-onme"],"mad-blocked-annoyed":["sad-heavy","disgusted-yuck"]};
 { const at=k=>k.split("-").slice(1).reduce((n,id)=>n.kids.find(x=>x.id===id),TOP.find(e=>e.id===k.split("-")[0]));
   for(const k in ALSO) ALSO[k].forEach(b=>at(b).kids.push({...at(k)})); }
 
@@ -546,7 +550,7 @@ function startBreath(){
 // ---------- Spanish. Neutral Latin American, informal "tú". Feelings are nouns, so nothing depends on the reader's gender. ----------
 // UI: the English phrase, then the Spanish.
 const UI_ES={
-"How do you feel?":"¿Cómo te sientes?","I'm not sure":"No lo sé","What is this?":"¿Qué es esto?","Share it":"Compartir","Browse all feelings":"Ver todas las emociones",
+"How do you feel?":"¿Cómo te sientes?","I'm not sure":"No lo sé","What is this?":"¿Qué es esto?","Share it":"Compartir","All feelings":"Todas las emociones","Home":"Inicio","Tap any one to open it.":"Toca cualquiera para abrirla.",
 "Back":"Atrás","Add it to your phone":"Agrégala a tu teléfono","No app store needed":"Sin tienda de apps","No app store needed. It gets its own icon, and it works without a connection.":"No necesitas una tienda de apps. Tiene su propio ícono y funciona sin conexión.","Add it now":"Agregar ahora","On iPhone":"En iPhone","On Android":"En Android",
 "Open this page in Safari.|Tap Share, the square with an arrow pointing up.|Tap Add to Home Screen.":"Abre esta página en Safari.|Toca Compartir, el cuadrado con una flecha hacia arriba.|Toca Agregar a inicio.","Open this page in Chrome.|Tap the three dots at the top.|Tap Add to Home screen.":"Abre esta página en Chrome.|Toca los tres puntos de arriba.|Toca Agregar a pantalla principal.","More":"Más","Forward":"Adelante","Layers you came through":"Capas por las que pasaste","Which one is closest?":"¿Cuál se acerca más?","That's okay.":"Está bien no saber.",
 "At the root":"En la raíz","What to do with it":"Qué hacer con esto","Good to know":"Bueno saberlo","A Buddhist teaching":"Una enseñanza budista","Close by":"Emociones cercanas",
@@ -725,13 +729,15 @@ async function pass(i){
 }
 const ps=t=>t.split("|").map(p=>`<p>${p}</p>`).join("");
 const layers=id=>{const up=[];for(let p=N[id]?.up;p&&p!=="home";p=N[p].up)up.unshift(p);
-  return `<nav aria-label="${t("Layers you came through")}"><button class="layer pad" data-go="home" style="--b:#fff;--f:#2B1512"><i aria-hidden="true">${TOP.map(e=>`<u style="background:${e.c}"></u>`).join("")}</i>${t("Browse all feelings")}</button>${up.map(p=>`<button class="layer pad" data-go="${p}" style="--b:${N[p].c};--f:${N[p].f}">${N[p].name}</button>`).join("")}</nav>`};
+  return `<nav aria-label="${t("Layers you came through")}"><div class="tops pad"><button class="layer" data-go="home"><i aria-hidden="true">${TOP.map(e=>`<u style="background:${e.c}"></u>`).join("")}</i>${t("Home")}</button>${id==="all"?"":`<button class="layer" data-go="all">${t("All feelings")}</button>`}</div>${up.map(p=>`<button class="layer pad" data-go="${p}" style="--b:${N[p].c};--f:${N[p].f}">${N[p].name}</button>`).join("")}</nav>`};
 const talk=()=>`<button class="t strip" data-go="help" style="--b:#fff;--f:#1B3850"><b>${t("Talk to someone")}</b></button>`;
 const arrow=d=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d<0?"M14 5l-7 7 7 7":"M10 5l7 7-7 7"}"/></svg>`;
 const bar=()=>`<div class="bar"><button data-step="-1">${arrow(-1)}${t("Back")}</button><button class="more" data-more hidden>${t("More")}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15M5.5 12.5L12 19l6.5-6.5"/></svg></button><button data-step="1" ${at<trail.length-1?"":"hidden"}>${t("Forward")}${arrow(1)}</button></div>`;
 
 function view(id){
-  if(id==="home") return ["#fff","#2B1512",`<div class="say pad" style="padding-block:22px 18px"><h1 tabindex="-1" style="font-size:clamp(34px,9.4vw,58px)">${t("How do you feel?")}</h1></div><div class="tiles main">${TOP.map(e=>tile(e.id,e.name,"",e.c,e.f,e.id)).join("")}</div><div class="row">${tile("unsure",t("I'm not sure"),"","#fff","#2B1512").replace('class="t"','class="t strip"')}<button class="lang" data-lang="${lang==="es"?"en":"es"}" lang="${lang==="es"?"en":"es"}">${lang==="es"?"English":"Español"}</button></div><div class="pair"><button data-go="about">${t("What is this?")}</button><button data-go="share">${t("Share it")}</button></div>`];
+  if(id==="home") return ["#fff","#2B1512",`<div class="say pad" style="padding-block:22px 18px"><h1 tabindex="-1" style="font-size:clamp(34px,9.4vw,58px)">${t("How do you feel?")}</h1></div><div class="tiles main">${TOP.map(e=>tile(e.id,e.name,"",e.c,e.f,e.id)).join("")}</div><div class="pair lead"><button data-go="unsure">${t("I'm not sure")}</button><button data-go="all">${lang==="es"?"Ver todas":t("All feelings")}</button></div><div class="pair"><button data-go="about">${t("What is this?")}</button><button data-go="share">${t("Share it")}</button><button class="lang" data-lang="${lang==="es"?"en":"es"}" lang="${lang==="es"?"en":"es"}">${lang==="es"?"English":"Español"}</button></div>`];
+  if(id==="all") return ["#fff","#2B1512",layers(id)+`<div class="say pad"><h1 tabindex="-1">${t("All feelings")}</h1><p>${t("Tap any one to open it.")}</p></div>
+    ${TOP.map(e=>`<section class="panel group pad" style="--b:${e.c};color:${e.f}"><h2>${e.name}</h2><div class="chips">${[...new Map(e.kids.flatMap(b=>b.kids).map(x=>[x.id,x])).values()].sort((a,b)=>a.name.localeCompare(b.name,lang)).map(x=>`<button data-go="${x.key}" data-c="${x.c}">${x.name}</button>`).join("")}</div></section>`).join("")}`+bar()];
   if(id==="about") return ["#fff","#2B1512",layers(id)+`<div class="say pad"><div class="brand">${LOGO()}<div><h1 tabindex="-1">Deep Down</h1><p>${t("An emotional compass")}</p></div></div><p>${t("Deep down, how do you feel? Maybe you're just generally upset, or mad, or feeling good. That's enough to start.")}</p><p>${t("Tap the word that's closest to how you feel, then keep tapping down until you find one that fits.")}</p><p>${t("Continue to explore the feeling as deeply as you need to, look underneath and around it, and find good ways to work with it in the moment.")}</p></div>
     <div class="sheet">${ABOUT.map(([c,f,h,p],i)=>{ if(lang==="es") [h,p]=ABOUT_ES[i]; return `<section class="panel pad" style="--b:${c};color:${f};padding-block:36px"><h2>${h}</h2>${ps(p)}</section>${i===4?talk():""}`; }).join("")}</div>
     ${canAdd()?tile("install",t("Add it to your phone"),t("No app store needed"),"#1d0d0a","#fff"):""}${tile("share",t("Share it"),t("It's free. Pass it on."),"#fff","#2B1512")}`+bar()];
@@ -741,7 +747,7 @@ function view(id){
   if(id==="install") return ["#fff","#2B1512",layers(id)+`<div class="say pad"><h1 tabindex="-1">${t("Add it to your phone")}</h1><p>${t("No app store needed. It gets its own icon, and it works without a connection.")}</p></div>
     ${installer?`<button class="t" data-install style="--b:#1d0d0a;--f:#fff"><b>${t("Add it now")}${chev}</b></button>`:""}
     <div class="sheet">${[[TOP[1].c,"On iPhone","Open this page in Safari.|Tap Share, the square with an arrow pointing up.|Tap Add to Home Screen."],[TOP[4].c,"On Android","Open this page in Chrome.|Tap the three dots at the top.|Tap Add to Home screen."]].map(([c,h,p])=>`<section class="panel pad" style="--b:${c};color:#fff;padding-block:36px"><h2>${t(h)}</h2>${ps(t(p))}</section>`).join("")}</div>`+bar()];
-  if(id==="unsure") return ["#fff","#2B1512",layers(id)+`<div class="say pad"><h1 tabindex="-1">${t("That's okay.")}</h1><p>${t("Which one is closest?")}</p></div><div class="tiles">${TOP.map(e=>tile(e.id,e.hint,"",e.c,e.f)).join("").replace(/<b>/g,'<b style="font-size:clamp(25px,6.6vw,34px)">')}</div>${talk()}`];
+  if(id==="unsure") return ["#fff","#2B1512",layers(id)+`<div class="say pad"><h1 tabindex="-1">${t("That's okay.")}</h1><p>${t("Which one is closest?")}</p></div><div class="tiles">${TOP.map(e=>tile(e.id,e.hint,"",e.c,e.f)).join("").replace(/<b>/g,'<b style="font-size:clamp(25px,6.6vw,34px)">')}</div>${tile("all",t("All feelings"),"","#fff","#2B1512").replace('class="t"','class="t strip"')}${talk()}`];
   if(id==="help") return ["#1B3850","#fff",layers(id)+`<div class="say pad"><h1 tabindex="-1">${t("Talk to someone")}</h1><p>${t("You don't have to be in crisis. These are free, day or night.")}</p></div>
     <div class="tiles">
     <a class="big t" href="tel:988" style="--b:#24506F"><b>988</b><span>${t("Call or text, in the US")}</span></a>
@@ -772,20 +778,21 @@ let installer=null;
 const canAdd=()=>/^http/.test(location.protocol)&&!matchMedia("(display-mode:standalone)").matches&&!navigator.standalone;
 addEventListener("beforeinstallprompt",e=>{e.preventDefault();installer=e;if(location.hash==="#install")show();});
 addEventListener("appinstalled",()=>{installer=null;if(location.hash==="#install")go("home");});
-const ok=id=>id==="install"||id==="breathe"||!!showKey(id)||["about","share"].includes(id)||id==="home"||id==="unsure"||id==="help"||!!N[id];
+const ok=id=>id==="install"||id==="breathe"||!!showKey(id)||["about","share","all"].includes(id)||id==="home"||id==="unsure"||id==="help"||!!N[id];
+let allY=0; history.scrollRestoration="manual";
 function show(){
   let id=location.hash.slice(1)||"home"; if(!ok(id)) id="home";
-  if(id!==trail[at]){ if(at>0&&trail[at-1]===id) at--; else if(trail[at+1]===id) at++; else {trail=trail.slice(0,at+1).concat(id);at=trail.length-1;} }
+  let y=0; if(id!==trail[at]){ if(trail[at]==="all") allY=scrollY; if(at>0&&trail[at-1]===id){at--;y=allY;} else if(trail[at+1]===id){at++;y=allY;} else {trail=trail.slice(0,at+1).concat(id);at=trail.length-1;} }
   const [bg,fg,html]=view(id);
   document.documentElement.style.setProperty("--c",bg); document.documentElement.style.setProperty("--on",fg);
-  clearInterval(breathing); app.innerHTML=html; scrollTo(0,0); if(id==="breathe") startBreath(); app.querySelector("h1").focus({preventScroll:true}); hint();
+  clearInterval(breathing); app.innerHTML=html; scrollTo(0,id==="all"?y:0); if(id==="breathe") startBreath(); app.querySelector("h1").focus({preventScroll:true}); hint();
 }
 const go=id=>{ if(id===trail[at]) return; location.hash=id; };
 function step(d){ if(d<0) at>0?history.back():go(N[trail[at]]?.up||"home"); else if(at<trail.length-1) history.forward(); }
 // The tapped band grows until it fills the screen, then the next layer appears.
 function grow(el,done){
   if(still.matches||!el.animate) return done();
-  const r=el.getBoundingClientRect(),g=document.createElement("div"); g.id="grow"; g.style.background=getComputedStyle(el).backgroundColor; document.body.append(g); busy=true;
+  const r=el.getBoundingClientRect(),g=document.createElement("div"); g.id="grow"; g.style.background=el.dataset.c||getComputedStyle(el).backgroundColor; document.body.append(g); busy=true;
   const end=()=>{ if(!busy) return; busy=false; done(); setTimeout(()=>{const f=g.animate([{opacity:1},{opacity:0}],{duration:200});f.onfinish=()=>g.remove();setTimeout(()=>g.remove(),260)},40); };
   g.animate([{clipPath:`inset(${Math.max(0,r.top)}px ${Math.max(0,innerWidth-r.right)}px ${Math.max(0,innerHeight-r.bottom)}px ${Math.max(0,r.left)}px)`},{clipPath:"inset(0px 0px 0px 0px)"}],{duration:300,easing:"cubic-bezier(.3,.7,.2,1)",fill:"both"}).onfinish=end;
   setTimeout(end,420);
